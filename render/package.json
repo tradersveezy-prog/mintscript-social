@@ -1,0 +1,10 @@
+{
+  "name": "mintscript-social-render",
+  "private": true,
+  "description": "Renders MintScript X / Instagram / TikTok graphics to the brand guide (claude/brand-guide.md). Usage: npm i && node render.js OUTDIR [KEYED_LOGO_PNG]",
+  "dependencies": {
+    "@fontsource/archivo": "^5.0.0",
+    "@fontsource/inter": "^5.0.0",
+    "@fontsource/jetbrains-mono": "^5.0.0"
+  }
+}
