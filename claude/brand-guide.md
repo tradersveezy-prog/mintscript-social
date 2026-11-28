@@ -48,6 +48,10 @@ Background: horizontal lines every 80px (white 2.8%), mint glow top-right (16%),
 | X banner | 1500×500 | PNG |
 TikTok safe zone: all text/logo/CTA inside x 130–950, y 250–1480; lower half stays left of x 850.
 
+## Coin names in copy
+- X copy: write cashtags, `$BTC` and `$ETH`, never "Bitcoin" or "Ether". X turns cashtags into ticker tags. Cashtags are fine on X; the no-hashtags rule still applies.
+- Never write "Ether" anywhere. Use ETH.
+
 ## Don'ts
 No old palette, no second accent colour, no gradient text on social, no emojis on graphics, max one mint phrase per headline, shorten copy before shrinking text.
 
