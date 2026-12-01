@@ -11,11 +11,14 @@ Source of truth for colours, fonts, logo and layout on every MintScript graphic.
 | line | #282A33 | Borders, dividers |
 | text | #F3F2F7 | Headlines, main text |
 | muted | #8E93A4 | Body copy, labels, URL |
-| mint | #2FD98A | THE brand accent: headline accent words, eyebrow, CTA, wins, Live pills, big numbers |
-| red | #E85A6B | Losses, negative numbers |
-| amber | #F4A823 | Sticker, Today pills, warnings |
-| purple | #A98EFA | Bottom-left background glow only |
-| blue | #5C98F9 | Spare accent for charts/educational assets |
+| mint | #2FD98A | Primary brand colour: CTA button (always), wins, Live pills; one of the rotating lead accents |
+| red | #E85A6B | Losses, negative numbers; lead accent only for down-move posts |
+| amber | #F4A823 | Sticker, Today pills, warnings; rotating lead accent |
+| purple | #A98EFA | Background glow; rotating lead accent |
+| blue | #5C98F9 | Charts, educational assets; rotating lead accent |
+
+### Lead accent rotation (added 1 Dec 2026)
+Each post set picks ONE lead accent from mint / amber / blue / purple / red (red only for down moves). The lead accent drives the headline accent phrase, eyebrow, big numbers, chart lines, glows and colour blocks. The CTA button stays mint on every graphic. Don't reuse the lead accent of either of the last 2 post sets. Max two accent colours per graphic (lead + mint CTA, plus semantic red/mint for down/up numbers).
 Background: horizontal lines every 80px (white 2.8%), mint glow top-right (16%), purple glow bottom-left (13%), blur 90px.
 
 ## Fonts
@@ -37,7 +40,8 @@ Background: horizontal lines every 80px (white 2.8%), mint glow top-right (16%),
 - CTA button: mint fill, bg-coloured Inter 600 text, radius 14. Default label "Join the free Discord".
 - Footer: full logo + "mintscript.io" (muted mono) left, CTA right, 1.5px line divider above.
 - Sticker (classic layout only): amber fill, dark mono caps, rotated -2°, "No good setup = no message".
-- Layouts: classic / day sheet / big number. Never the same layout two posts in a row.
+- Layouts: classic / day sheet / big number / chart (line or bar from sourced data) / split comparison (two halves, before vs after or coin vs coin) / explainer steps (numbered 1-2-3) / colour block (full-bleed lead-accent panel with dark text) / quote card (one big sourced stat or headline in a large card). Don't reuse a layout from the last 2 post sets, and give X, Instagram and TikTok different layouts within one set.
+- TikTok motion: rotate count-up, staggered reveal, chart draw-in, word-by-word headline; don't use the same fade-up every time.
 
 ## Sizes
 | Platform | px | Format |
@@ -53,7 +57,7 @@ TikTok safe zone: all text/logo/CTA inside x 130–950, y 250–1480; lower half
 - Never write "Ether" anywhere. Use ETH.
 
 ## Don'ts
-No old palette, no second accent colour, no gradient text on social, no emojis on graphics, max one mint phrase per headline, shorten copy before shrinking text.
+No old palette, no more than two accent colours on one graphic, no gradient text on social, no emojis on graphics, max one accent phrase per headline, shorten copy before shrinking text.
 
 ## Tokens (JSON)
 ```json
