@@ -46,11 +46,14 @@ Background: horizontal lines every 80px (white 2.8%), mint glow top-right (16%),
 ## Sizes
 | Platform | px | Format |
 |---|---|---|
-| X | 1200×675 | PNG |
-| Instagram | 1080×1080 | PNG |
-| TikTok | 1080×1920 | MP4 ~9s 30fps, must say "crypto" on screen |
+| X | 1200×675 layout, exported at 2× = 2400×1350 | PNG (x_2400x1350.png) |
+| Instagram | 1080×1080 (rendered at 2×, Lanczos down to 1080) | PNG |
+| TikTok | 1080×1920 (frames rendered at 2×, Lanczos down, x264 CRF 16) | MP4 ~9s 30fps, must say "crypto" on screen |
 | X banner | 1500×500 | PNG |
 TikTok safe zone: all text/logo/CTA inside x 130–950, y 250–1480; lower half stays left of x 850.
+
+## Export quality (added 2 Dec 2026)
+X re-encodes uploads as JPEG and phones display at 2×, so a 1× render looks grainy and soft on X. Never screenshot at deviceScaleFactor 1 for final files. Use the export block at the bottom of `render/render.js` unchanged: X at 2400×1350, Instagram rendered at 2160 then Lanczos to 1080, TikTok frames at 2160×3840 then Lanczos to 1080×1920 and x264 CRF 16, preset medium.
 
 ## Coin names in copy
 - X copy: write cashtags, `$BTC` and `$ETH`, never "Bitcoin" or "Ether". X turns cashtags into ticker tags. Cashtags are fine on X; the no-hashtags rule still applies.

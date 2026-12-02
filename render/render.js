@@ -1,4 +1,4 @@
-// MintScript brand guide v2 renderer. Usage: node render2.js OUTDIR [LOGO_PNG_ALREADY_KEYED]
+// MintScript renderer. Usage: node render.js OUTDIR [LOGO_PNG_ALREADY_KEYED]. Outputs final files (X 2400x1350, IG 1080, TikTok mp4).
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
 const F = path.join(__dirname, 'node_modules/@fontsource');
@@ -96,18 +96,28 @@ const overlay = `<div style="position:absolute;inset:0;pointer-events:none">
 <div style="position:absolute;left:950px;top:250px;right:0;height:710px;background:rgba(255,0,0,.35)"></div>
 <div style="position:absolute;left:850px;top:960px;right:0;height:520px;background:rgba(255,0,0,.35)"></div></div>`;
 
+// OUTPUT QUALITY (Sumant, 2 Dec: X images looked grainy). Everything renders at 2x:
+// X is uploaded at 2400x1350 so X's JPEG re-encode and retina phones keep text sharp;
+// Instagram is rendered at 2160 and downscaled to 1080 with Lanczos; TikTok frames render
+// at 2160x3840, are downscaled with Lanczos and encoded at CRF 16.
+const { execFileSync } = require('child_process');
 (async () => {
   fs.mkdirSync(out + '/frames', { recursive: true });
   const b = await chromium.launch();
-  const page = async (html, w, h) => { const p = await b.newPage({ viewport: { width: w, height: h } }); await p.setContent(html); await p.evaluate(() => document.fonts.ready); return p; };
+  const page = async (html, w, h, sc = 1) => { const p = await b.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: sc }); await p.setContent(html); await p.evaluate(() => document.fonts.ready); return p; };
   const check = async (html, w, h, name, zone) => {
     const p = await page(html, w, h);
-    const r = await p.evaluate(([w,h,zone]) => [...document.querySelectorAll('.eyebrow,.h,.body,.num,.card,.pill,.cta,.url,.sticker,.v,.lab,img,.cap')].map(e => { const b = e.getBoundingClientRect(); const bad = b.right > w || b.bottom > h || b.left < 0 || e.scrollWidth > e.clientWidth + 1 || (zone && (b.left < 130 || b.right > 950 || b.top < 250 || b.bottom > 1480 || (b.bottom > 960 && b.right > 850))); return bad ? `${e.className||e.tagName} [${[b.left,b.top,b.right,b.bottom].map(Math.round)}]` : null; }).filter(Boolean), [w,h,zone]);
+    const r = await p.evaluate(([w,h,zone]) => [...document.querySelectorAll('.eyebrow,.h,.body,.num,.card,.pill,.cta,.url,.sticker,.v,.lab,img,.cap,.row,.t,.n1,.n2')].map(e => { const b = e.getBoundingClientRect(); const bad = b.right > w || b.bottom > h || b.left < 0 || e.scrollWidth > e.clientWidth + 1 || (zone && (b.left < 130 || b.right > 950 || b.top < 250 || b.bottom > 1480 || (b.bottom > 960 && b.right > 850))); return bad ? `${e.className||e.tagName} [${[b.left,b.top,b.right,b.bottom].map(Math.round)}]` : null; }).filter(Boolean), [w,h,zone]);
     console.log(name, r.length ? 'PROBLEMS: ' + r.join('; ') : 'ok'); await p.close();
   };
   await check(X, 1200, 675, 'X'); await check(IG, 1080, 1080, 'IG'); await check(TT(9), 1080, 1920, 'TT', true);
-  for (const [html, w, h, f] of [[X,1200,675,'x_1200x675.png'],[IG,1080,1080,'ig_1080x1080.png'],[TT(9).replace('</body>', overlay+'</body>'),1080,1920,'tt_safezone_check.png']]) { const p = await page(html, w, h); await p.screenshot({ path: `${out}/${f}` }); await p.close(); }
-  const p = await page(TT(0), 1080, 1920);
-  for (let i = 0; i < 270; i++) { await p.setContent(TT(i / 30)); await p.screenshot({ path: `${out}/frames/f${String(i).padStart(4,'0')}.png` }); }
+  for (const [html, w, h, f] of [[X,1200,675,'x_2400x1350.png'],[IG,1080,1080,'ig_2160.png'],[TT(9).replace('</body>', overlay+'</body>'),1080,1920,'tt_safezone_check.png']]) { const p = await page(html, w, h, 2); await p.screenshot({ path: `${out}/${f}` }); await p.close(); }
+  const ff = (...a) => execFileSync('ffmpeg', ['-loglevel','error','-y',...a], { stdio: 'inherit' });
+  ff('-i', `${out}/ig_2160.png`, '-vf', 'scale=1080:1080:flags=lanczos', `${out}/instagram_1080x1080.png`);
+  const p = await page(TT(0), 1080, 1920, 2);
+  for (let i = 0; i < 270; i++) { await p.setContent(TT(i / 30)); await p.evaluate(() => document.fonts.ready); await p.screenshot({ path: `${out}/frames/f${String(i).padStart(4,'0')}.jpg`, type: 'jpeg', quality: 95 }); }
   await b.close();
+  ff('-framerate','30','-i',`${out}/frames/f%04d.jpg`,'-vf','scale=1080:1920:flags=lanczos,format=yuv420p','-c:v','libx264','-preset','medium','-crf','16','-movflags','+faststart',`${out}/tiktok_1080x1920.mp4`);
+  ff('-sseof','-0.5','-i',`${out}/tiktok_1080x1920.mp4`,'-frames:v','1',`${out}/tt_late.png`);
+  console.log('files: x_2400x1350.png, instagram_1080x1080.png, tiktok_1080x1920.mp4, tt_late.png, tt_safezone_check.png');
 })();
