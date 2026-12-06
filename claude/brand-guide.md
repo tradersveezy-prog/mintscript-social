@@ -59,6 +59,9 @@ X re-encodes uploads as JPEG and phones display at 2×, so a 1× render looks gr
 - X copy: write cashtags, `$BTC` and `$ETH`, never "Bitcoin" or "Ether". X turns cashtags into ticker tags. Cashtags are fine on X; the no-hashtags rule still applies.
 - Never write "Ether" anywhere. Use ETH.
 
+## No sources on posts (added 6 Dec 2026)
+Never put source names, "Source:"/"Sources:" lines or attributions on any graphic, on-screen text, caption, thread item or alt text. MintScript writes the content in its own words. Numbers are still checked against two sources behind the scenes, but the sources are never published.
+
 ## Don'ts
 No old palette, no more than two accent colours on one graphic, no gradient text on social, no emojis on graphics, max one accent phrase per headline, shorten copy before shrinking text.
 
