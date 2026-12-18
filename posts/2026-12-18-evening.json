@@ -1,0 +1,17 @@
+{
+ "category": "e) explainer: why crypto weekends trade thinner",
+ "format": "short guide",
+ "lead_accent": "blue",
+ "layouts": {
+  "x": "explainer steps",
+  "ig": "classic (no sticker)",
+  "tiktok": "colour block (panel wipe-in + word-by-word headline + staggered reveal)"
+ },
+ "x": "$BTC trades 24/7. The liquidity doesn't.\n\nWhy weekends trade thinner:\n\n1. Spot ETFs and many big desks only trade on weekdays\n2. Fewer orders in the book, so one order moves price further\n3. A move on low volume proves less\n\nRead weekend moves with that in mind.",
+ "x_alt": "A weekend move in $BTC isn't the same as a weekday move.\n\nWith ETFs closed and fewer orders in the book, it takes less money to push price around. Note the move, but treat it as less confirmed until weekday volume shows up.",
+ "ig": "Crypto never closes. That doesn't mean every hour trades the same.\n\nWeekends are when the market is at its thinnest. Here's what changes, and how to read it:\n\n1. Part of the market goes home. Spot ETFs only trade when stock markets are open, and many institutional desks work weekday hours. A lot of the big, steady flow simply isn't there.\n\n2. The order book gets thinner. With fewer orders waiting at each price, one large buy or sell moves price further than it would on a Tuesday.\n\n3. Spikes and wicks come easier. Thin books make it cheaper to push price through obvious levels, which is where stops tend to cluster.\n\n4. A move on low volume proves less. Note it, but give it less weight until weekday volume shows whether it holds.\n\nOne more: on most crypto charts the weekly candle closes at 00:00 UTC on Monday, right at the end of that thin window.\n\nMore plain-language crypto education in our free Discord. Link in bio.",
+ "tiktok_caption": "Crypto trades 24/7, but weekends trade thinner. ETFs are closed and fewer orders sit in the book, so the same order moves price further. Give weekend moves less weight until weekday volume returns. More crypto education in our free Discord, link in bio.",
+ "tiktok_title": "Why crypto weekends trade thinner",
+ "alt_x": "MintScript graphic, crypto explainer. Headline: Crypto never closes. The liquidity does, with the liquidity does in blue. Text: Weekends are when the market is at its thinnest. Read weekend moves with that in mind. Three numbered cards: 01 Part of the market goes home: spot ETFs and many big desks only trade on weekdays. 02 The order book gets thinner: fewer orders at each price, so one order moves price further. 03 Low-volume moves prove less: give them less weight until weekday volume returns. Footer: MintScript logo, mintscript.io, Join the free Discord button.",
+ "alt_ig": "MintScript graphic, crypto explainer. Headline: Same order. Bigger move, with bigger move in blue. Card comparing Weekday, deep book: more orders at each price soak up a big trade; and Weekend, thin book in blue: fewer orders, so the same trade pushes price further. Text: Crypto trades 24/7, but not with the same depth. A weekend move on low volume proves less. Footer: MintScript logo, mintscript.io, Join the free Discord button."
+}
