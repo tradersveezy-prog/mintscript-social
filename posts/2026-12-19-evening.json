@@ -1,0 +1,17 @@
+{
+ "category": "d) market data deep-dive: total stablecoin supply (~$280B) and why it isn't all 'sidelined cash'",
+ "format": "short guide",
+ "lead_accent": "amber",
+ "layouts": {
+  "x": "big number",
+  "ig": "explainer steps (reused from 18 Dec evening X: only big number and day sheet were unused in the last 2 sets)",
+  "tiktok": "day sheet (word-by-word headline + count-up + staggered row reveal)"
+ },
+ "x": "About $280B sits in stablecoins. It's often called sidelined cash waiting to buy crypto. Most of it isn't.\n\nHow to read it:\n1. Watch the change, not the size\n2. Growing supply = new dollars coming in\n3. Moving onto exchanges = closer to being spent",
+ "x_alt": "Stablecoin supply is about $280B. Big number, but much of it already works as collateral, trading capital and dollar savings.\n\nThe useful read is the direction: are new dollars coming in, or leaving?",
+ "ig": "Stablecoin supply isn't a pile of cash waiting to buy crypto.\n\nAround $280 billion sits in stablecoins right now. You'll often hear it called \"dry powder\", as if all of it is about to flow into the market. Here's a better way to read it:\n\n1. Most of it is already working. Stablecoins are used as trading collateral, in DeFi, for payments and as dollar savings.\n\n2. Watch the change, not the level. Growing supply means new dollars are coming into crypto. Shrinking supply means dollars are being redeemed and leaving.\n\n3. Check where it sits. Stablecoins moving onto exchanges are closer to being spent than ones parked in wallets or DeFi.\n\n4. Use it as context. It describes the backdrop. It doesn't time a move.\n\nMore plain-language crypto education in our free Discord. Link in bio.",
+ "tiktok_caption": "Crypto myth: the ~$280B in stablecoins is cash waiting to buy. Much of it is already in use. Watch whether supply is growing or shrinking, and how much moves onto exchanges. More crypto education in our free Discord, link in bio.",
+ "tiktok_title": "Is $280B in crypto stablecoins waiting to buy?",
+ "alt_x": "MintScript graphic, crypto market data. Large amber number: about $280B, total stablecoin supply, mid-December. Headline: It's not all sidelined cash, with sidelined cash in amber. Text: Much of it is already working as collateral, trading capital and dollar savings. Watch the change and where it sits, not the size. Footer with MintScript logo, mintscript.io and a Join the free Discord button.",
+ "alt_ig": "MintScript graphic, crypto market data, about $280B in stablecoins. Headline: How to read stablecoin supply, in amber. Four numbered cards: 01 It's not all waiting to buy: much of it already works as collateral, in DeFi and as dollar savings. 02 Watch the change, not the level: growing supply means new dollars coming in, shrinking means dollars leaving. 03 Check where it sits: stablecoins moving onto exchanges are closer to being spent. 04 Use it as context: it describes the backdrop, it doesn't time a move. Footer with MintScript logo, mintscript.io and a Join the free Discord button."
+}
