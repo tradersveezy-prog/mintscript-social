@@ -1,0 +1,13 @@
+{
+ "category": "b) weekly recap: BTC roughly flat on the week but fell ~11% and climbed ~11% back inside it",
+ "format": "short and useful",
+ "lead_accent": "purple",
+ "layouts": {"x": "chart (daily closes + Wednesday wick)", "ig": "split comparison", "tiktok": "quote card (word-by-word headline + count-up)"},
+ "x": "$BTC is down about 1% this week. Sounds quiet. It wasn't.\n\nPrice fell about 11% from Monday's open to Wednesday's low near $42.5k, then climbed about 11% back.\n\nA weekly % change only compares two prices. Check the range before calling a week calm.",
+ "x_alt": "A flat weekly candle can hide a big week.\n\n$BTC opened Monday near $47.6k, hit about $42.5k on Wednesday and is back near $47k.\n\nThe % change says nothing happened. The range says a lot did.",
+ "ig": "Bitcoin looks almost unchanged this week, about 1% below Monday's open. That number hides most of the week.\n\nIn between, price dropped roughly 11% to around $42.5k on Wednesday, then climbed all the way back.\n\nA weekly percentage change only compares two prices. The range shows how far the market actually travelled, and how much risk anyone holding it really carried.\n\nMore plain-language crypto education in our free Discord. Link in bio.",
+ "tiktok_caption": "Crypto lesson from this week: bitcoin is about 1% down since Monday, but it fell around 11% and climbed back in between. A weekly % change only compares two prices, so check the range too. More crypto education in our free Discord, link in bio.",
+ "tiktok_title": "A flat crypto week that wasn't",
+ "alt_x": "MintScript graphic, BTC weekly recap. Headline: Down 1%. Not a quiet week, with not a quiet week in purple. Text: Price fell about 11% from Monday's open to Wednesday's low, then climbed about 11% back. The weekly % change only compares two prices. Purple line chart of daily closes from the week open near $47.6K down to Wednesday, with a wick to a low near $42.5K, then back up to about $47.1K now.",
+ "alt_ig": "MintScript graphic, crypto weekly recap. Headline: One number. Two stories, with two stories in purple. Two cards side by side. Left, what the % says: minus 1%, BTC vs Monday's open, looks like nothing happened. Right, in purple, what the week did: minus 11%, plus 11%, down to about $42.5K on Wednesday, then all the way back."
+}
