@@ -1,0 +1,17 @@
+{
+  "category": "e) Explainer: what crypto funding rates actually show",
+  "format": "short guide (X 3-post thread, IG numbered caption)",
+  "lead_accent": "purple",
+  "layouts": {"x": "split comparison (positive vs negative funding)", "ig": "colour block (full-bleed purple panel)", "tiktok": "classic, wipe reveal (clip-path) motion"},
+  "x_thread": [
+    "Most people read crypto funding rates as a timing signal. They aren't. Funding tells you how crowded one side of $BTC and $ETH perps is, not when that side gets squeezed.\n\nA short guide:",
+    "1. Funding is a regular payment between longs and shorts on perpetual futures. It keeps the contract price close to spot.\n\n2. Positive funding: longs pay shorts. Negative funding: shorts pay longs.",
+    "3. High funding isn't a sell signal on its own. In strong trends it can stay high for a long time.\n\n4. What's useful is crowding plus a move against it. When a crowded side gets caught, forced liquidations can make the move bigger.\n\nMore in our free Discord."
+  ],
+  "x_alt": "High funding on $BTC perps doesn't mean price is about to drop. It means longs are paying to stay in, so the trade is crowded. Crowding only matters once price moves against it, which is when forced selling can make the move bigger.",
+  "ig": "High funding isn't a sell signal.\n\nFunding rates are one of the most misread numbers in crypto. Here's what they actually tell you:\n\n1. What it is. Perpetual futures never expire, so exchanges use a regular payment between longs and shorts to keep the contract price close to spot.\n\n2. Which way it flows. Positive funding means longs pay shorts. Negative funding means shorts pay longs.\n\n3. What it measures. Positioning. Very high funding says many traders are paying to stay long. That's a crowded trade, not a countdown.\n\n4. Where it gets useful. A crowded side plus a move against it. When those traders get forced out, liquidations can push price further and faster.\n\nRead funding as a map of the crowd, not a timing tool.\n\nMore crypto education in our free Discord, link in bio.",
+  "tiktok_caption": "What crypto funding rates really show. Positive funding means longs pay shorts, negative means shorts pay longs. It tells you which side is crowded, not when that side gets squeezed. More crypto education in our free Discord, link in bio.",
+  "tiktok_title": "What crypto funding rates really show",
+  "alt_x": "MintScript graphic, crypto basics, funding rates. Headline: Funding shows the crowd, not the timing, with not the timing in purple. Two side-by-side cards. Positive funding: longs pay shorts. Traders are paying extra to stay long, the long side is crowded. Negative funding: shorts pay longs. Traders are paying to stay short, the short side is crowded. Footer with MintScript logo, mintscript.io and a Join the free Discord button.",
+  "alt_ig": "MintScript graphic, crypto basics, funding rates. Purple panel with headline: High funding isn't a sell signal. Text: It means longs are paying to stay in. That tells you the trade is crowded, not when it unwinds. Below: The useful part, a crowded side plus a move against it. That's when forced selling or buying can make the move bigger. Footer with MintScript logo, mintscript.io and a Join the free Discord button."
+}
