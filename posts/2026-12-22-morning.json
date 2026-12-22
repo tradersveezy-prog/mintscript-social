@@ -1,0 +1,17 @@
+{
+  "category": "d) Market data deep-dive: bitcoin's drawdown from its peak and the recovery math",
+  "format": "short and useful",
+  "lead_accent": "amber",
+  "layouts": {
+    "x": "quote card",
+    "ig": "day sheet (drop -> gain-to-recover rows)",
+    "tiktok": "big number (word-by-word headline + count-up + staggered reveal)"
+  },
+  "x": "$BTC sits about 64% below its ~$126K peak from October 2025. Most people assume a 64% rally gets it back. It doesn't. From ~$45.5K, the way back takes about +178%.\n\nA loss shrinks the base you recover from. That's why limiting losses matters more than chasing gains.",
+  "x_alt": "Down 50% needs +100% to get back. Down 64%, roughly where $BTC sits versus its ~$126K peak, needs about +178%.\n\nThe deeper the drop, the faster the climb back grows. That's the real reason risk comes before returns.",
+  "ig": "A 64% drop needs a 178% gain to undo.\n\nBitcoin sits about 64% below its October 2025 peak near $126K. Because a loss shrinks the base you recover from, the climb back is always bigger than the fall: −25% needs +33%, −50% needs +100%, −80% needs +400%.\n\nThat math is why protecting capital comes before chasing returns.\n\nMore crypto education in our free Discord, link in bio.",
+  "tiktok_caption": "Why crypto losses hurt more than gains help. Lose 50% and you need +100% just to break even. Bitcoin is about 64% below its peak, which means roughly +178% to get back there. Small losses are easy to recover from. Big ones aren't. More crypto education in our free Discord, link in bio.",
+  "tiktok_title": "Crypto math: why a 64% drop needs +178%",
+  "alt_x": "MintScript graphic, crypto math, bitcoin drawdown. Large card: A 64% drop needs +178%, with +178% in amber. Text: Bitcoin sits about 64% below its ~$126K peak from October 2025. From ~$45.5K, getting back takes about +178%. A loss shrinks the base you recover from. Footer with MintScript logo, mintscript.io and a Join the free Discord button.",
+  "alt_ig": "MintScript graphic, crypto math. Headline: The climb back is always steeper, with always steeper in amber. Table, if price drops versus gain to get back: minus 10% needs plus 11%, minus 25% needs plus 33%, minus 50% needs plus 100%, minus 64% needs plus 178% (highlighted, marked Bitcoin now), minus 80% needs plus 400%. Text: A loss shrinks the base you recover from. That's why protecting capital comes first. Footer with MintScript logo, mintscript.io and a Join the free Discord button."
+}
