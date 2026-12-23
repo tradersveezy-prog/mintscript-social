@@ -1,4 +1,6 @@
-# 2026-12-23 evening — trading education: RSI (thread / long read, amber)
+# 2026-12-23 evening — trading education: RSI (thread / long read, amber) — scheduled 17:00 Berlin
+
+Media attached by raw URL at commit 019f792 (Buffer upload_asset refused: connector needs reconnect with extra permissions). Buffer IDs: X 6b2bec6eb0bc44edf8c2d775, IG 6b2bec7db57ffc81ed842682, TikTok 6b2bec7e2cf6e485e4e26753.
 
 ## X thread (image on post 1)
 
