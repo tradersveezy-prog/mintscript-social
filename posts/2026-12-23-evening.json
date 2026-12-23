@@ -1,0 +1,24 @@
+{
+  "category": "h) Trading education: RSI, why overbought and oversold matter less than people think",
+  "format": "thread / long read (X 5-post thread, IG long caption)",
+  "lead_accent": "amber",
+  "layouts": {
+    "x": "big number (70)",
+    "ig": "day sheet (myth -> what it shows rows)",
+    "tiktok": "split comparison (reused: only big number and day sheet were unused in the last 2 sets), count-up + staggered slide reveal"
+  },
+  "x_thread": [
+    "Overbought doesn't mean sell. RSI above 70 is one of the most misread readings in crypto, on $BTC and everywhere else.\n\nWhat it actually measures, and where the real value is:",
+    "RSI compares the size of recent up closes with recent down closes, usually over 14 periods, on a 0 to 100 scale. Above 70 gets called overbought, below 30 oversold.\n\nIt's built entirely from past closes. It describes a move. It doesn't predict one.",
+    "That's why strong trends break the rule. In a powerful uptrend RSI can sit above 70 for a long time while price keeps climbing. Shorting every overbought reading means standing in front of the trend.",
+    "The other side matters too. Buying when RSI is already overbought often means chasing a move that has already happened. Overbought is a reason to be careful with new entries, not a reason to short.",
+    "Where RSI earns its keep: divergence. Price makes a higher high, RSI makes a lower high. The move continues with less force behind it. It's a warning, not a trigger, so let price confirm.\n\nMore crypto education in our free Discord."
+  ],
+  "x": "Overbought doesn't mean sell. RSI above 70 is one of the most misread readings in crypto, on $BTC and everywhere else.\n\nWhat it actually measures, and where the real value is:",
+  "x_alt": "RSI at 75 doesn't mean $BTC has to fall. It means price rose fast recently. Strong trends can stay overbought for a long time.\n\nThe more useful read is divergence: price making new highs while RSI makes lower ones.",
+  "ig": "Overbought and oversold matter less than you think.\n\nRSI is one of the first indicators most crypto traders learn, and one of the most misread. The usual rule goes: above 70, sell. Below 30, buy. Here's why that rule lets people down.\n\nRSI compares the size of recent up closes with recent down closes, usually over 14 periods, and scales the result from 0 to 100. Every input is a past close. So RSI tells you how fast price has moved, not where it goes next.\n\nIn a strong uptrend, RSI can stay above 70 for a long time while price keeps rising. Selling every overbought reading means fighting the trend. The same goes the other way: in a heavy downtrend, \"oversold\" can stay oversold.\n\nThere's still a lesson in the reading. Buying when RSI is already overbought often means chasing a move that has already happened. That's a reason for patience, not a reason to short.\n\nWhere RSI is genuinely useful is divergence. When price makes a higher high but RSI makes a lower high, the move is still going but with less force behind it. Treat it as a warning to tighten up and watch, then let price confirm before acting.\n\nRead RSI as a speedometer, not a stop sign.\n\nMore crypto education in our free Discord, link in bio.",
+  "tiktok_caption": "Overbought isn't a crypto sell signal. RSI above 70 means price rose fast, and strong trends can stay there for a long time. Divergence between price and RSI tells you more. More crypto education in our free Discord, link in bio.",
+  "tiktok_title": "Overbought isn't a crypto sell signal",
+  "alt_x": "MintScript graphic, crypto education, RSI. A huge amber number 70 labelled RSI overbought. Headline: Overbought isn't a sell signal, with isn't a sell signal in amber. Text: RSI above 70 means price rose fast. It doesn't mean the move is over. Strong trends can stay overbought for a long time. Footer with MintScript logo, mintscript.io and a Join the free Discord button.",
+  "alt_ig": "MintScript graphic, crypto education. Headline: What RSI actually tells you, with actually tells you in amber. A table with crossed-out myths and what RSI shows: Above 70 = sell, price rose fast, strong trends can stay there. Below 30 = buy, price fell fast, downtrends stay oversold too. RSI predicts, it's built from past closes, it lags. Just a number, divergence from price is where it's useful. Footer with MintScript logo, mintscript.io and a Join the free Discord button."
+}
