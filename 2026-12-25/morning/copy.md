@@ -4,6 +4,7 @@ Tone: keep this year's hard work in focus, the market will always be here, take 
 Layouts: X = big number (24/7), IG = day sheet ("Today's schedule": charts closed, family/friends open, this year's work kept), TikTok = classic with word-by-word headline + staggered reveal.
 Buffer IDs: X 6b2d5e44a2e9933895fa7c35, IG 6b2d5e44bc1a406ff0b42fb0, TikTok 6b2d5e45799bc4be8f2caf50 (media by raw URL at c150b04).
 Both automatic runs skip 2026-12-25; the first promo set moves to Tue 29 Dec.
+Music: holiday_warm.m4a (original, assets/music), mixed at -16 LUFS with fades.
 Encoder note: the sandbox ran x264 at veryfast CRF 13 instead of medium CRF 16.
 
 ## X
