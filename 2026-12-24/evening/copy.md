@@ -1,6 +1,8 @@
 # 2026-12-24 evening — explainer (e): a wick isn't a breakout, judge it on the close (short and useful, blue lead accent) — 17:00 Berlin
 
 Layouts: X = quote card (headline in a big card + two schematic candles), IG = split comparison (reused; only chart and quote card were unused in the last 2 sets), TikTok = chart (level line draws in, candles appear one by one, word-by-word headline, staggered labels).
+Media attached by raw URL at commit 2333fa5 (Buffer upload_asset refused: connector needs reconnect with extra permissions). Buffer IDs: X 6b2d3e28bc1a406ff0a816f9, IG 6b2d3e33780f48bf2a68fd56, TikTok 6b2d3e33bc1a406ff0a818e7.
+Encoder note: the sandbox ran x264 at veryfast CRF 13 instead of medium CRF 16.
 Facts used: on a chart set to UTC the daily candle closes at midnight UTC (01:00 Berlin in winter); chart timezone changes where daily candles start and end. Checked against two independent explainers (not published).
 
 ## X
