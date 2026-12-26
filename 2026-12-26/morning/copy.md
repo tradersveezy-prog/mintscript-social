@@ -1,6 +1,7 @@
 # 2026-12-26 morning — trading education (h): moving averages and lag (thread / long read, purple lead accent) — 10:00 Berlin
 
 Layouts: X = colour block (right purple panel, 100 days), IG = explainer steps (01-02-03), TikTok = chart (reused; only colour block and explainer steps were unused in the last 2 sets) with word-by-word headline, price + 30-period average draw-in on an illustrative series, marker pop and staggered reveal.
+Buffer IDs: X 6b2f7fbe3b7750b7eae9330f, IG 6b2f7fbe2b0a8710742d1d8e, TikTok 6b2f7fbf20526577bbb4882a (media uploaded to Buffer from raw URLs at e7bd492).
 Music: mixkit-beautiful-dream-493.m4a (calm/focused), mixed at -16 LUFS with fades.
 Encoder note: the sandbox ran x264 at veryfast CRF 13 instead of medium CRF 16.
 Facts used: a simple moving average weights each period equally, so it lags by about (n-1)/2 periods (about 100 days for a 200-day SMA); golden cross = 50-day crossing above the 200-day. Checked against two independent explainers (not published).
