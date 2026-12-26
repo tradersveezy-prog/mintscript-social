@@ -1,6 +1,7 @@
 # 2026-12-26 evening — product (f): a calmer routine, alerts at planned levels instead of watching every candle (short guide, blue lead accent) — 17:00 Berlin slot
 
 Layouts: X = split comparison (Watching every candle vs Alerts at planned levels), IG = quote card ("Mark it calm. Set the alert. Close the chart."), TikTok = explainer steps (reused; only split comparison and quote card were unused in the last 2 sets) with word-by-word headline and staggered slide-in steps.
+Buffer IDs: X 6b2fe45908ffecf39e85e120, IG 6b2fe45ab240e18b87014fe3, TikTok 6b2fe45a20526577bbda110a (media uploaded to Buffer from raw URLs at 8b7b76c).
 Music: mixkit-driving-ambition-32.m4a (confident/forward, product), mixed at -16 LUFS with fades.
 Encoder note: the sandbox ran x264 at veryfast CRF 13 instead of medium CRF 16.
 Facts used: none (no numbers). No results, no method.
