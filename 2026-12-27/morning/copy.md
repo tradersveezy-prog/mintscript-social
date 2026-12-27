@@ -1,6 +1,7 @@
 # 2026-12-27 morning — explainer (e): why weekends and holidays trade thinner (short and useful, amber lead accent) — 10:00 Berlin
 
 Layouts: X = classic (headline, body, fact card), IG = big number (5/7 days spot ETFs trade), TikTok = day sheet (Mon–Sun tiles, weekend tiles turn amber "THIN") with line-by-line headline slide-in, staggered tile pop and row reveal.
+Buffer IDs: X 6b30d07508ffecf39ed8422d, IG 6b30d07537f76de5f0d77392, TikTok 6b30d076b240e18b8753abe5 (media uploaded to Buffer from raw URLs at 458fd5e).
 Music: mixkit-lord-knows-293.m4a (calm/focused, education), mixed at -16 LUFS with fades.
 Encoder note: the sandbox ran x264 at veryfast CRF 13 instead of medium CRF 16.
 Facts used (no numbers published): spot BTC ETFs trade only during US stock-market hours, so not on weekends or market holidays; weekend crypto volume and liquidity run well below weekdays. Checked against two independent reports (not published).
