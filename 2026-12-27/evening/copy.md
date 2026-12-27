@@ -1,6 +1,7 @@
 # 2026-12-27 evening — weekly recap (b): Christmas week in spot BTC ETF flows, "one day isn't the week" (short guide, purple lead accent) — 17:00 Berlin slot
 
 Layouts: X = chart (bar chart of daily spot BTC ETF net flows Mon 21–Thu 24), IG = colour block (full-bleed purple panel, +$7.6M week net), TikTok = split comparison (reused; only chart and colour block were unused in the last 2 sets) with word-by-word headline, slide-in cards and count-up numbers.
+Buffer IDs: X 6b3133294276e63d63952c6b, IG 6b313329becfa98201836396, TikTok 6b31332a0bfafb393b9057f4 (media uploaded to Buffer from raw URLs at 54b1d9c).
 Music: mixkit-hip-hop-02-738.m4a (steady/thoughtful, weekly recap), mixed at -16 LUFS with fades.
 Encoder note: the sandbox ran x264 at veryfast CRF 13 instead of medium CRF 16.
 Facts used: US spot BTC ETF net flows, Dec 21–24 2026: Mon -$216.6M, Tue -$77.3M (Mon+Tue -$293.9M), Wed +$19.8M, Thu (Christmas Eve) +$281.7M, four-day week +$7.6M; BTC briefly above $50,000 on Christmas Day. Each checked against two independent reports (not published).
