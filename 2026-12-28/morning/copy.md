@@ -1,6 +1,7 @@
 # 2026-12-28 morning — BTC weekly outlook (a): short week, year-end close (thread / long read, blue lead accent) — 10:00 Berlin
 
 Layouts: X = explainer steps (01 Fed minutes, 02 jobless claims, 03 year-end close, with last week's H/L/C), IG = quote card ("Three candles close at once"), TikTok = chart (line of daily closes Dec 21–27; reused, only explainer steps and quote card were unused in the last 2 sets) with word-by-word headline, chart draw-in, count-up close and staggered rows.
+Buffer IDs: X 6b32225bc62895d0de5b43ea, IG 6b32225c5e47106afe573275, TikTok 6b32225cc62895d0de5b43f2 (media uploaded to Buffer from raw URLs at c85970d).
 Music: reflective_pad.m4a (steady/thoughtful, weekly outlook), mixed at -16 LUFS with fades.
 Encoder note: the sandbox ran x264 at veryfast CRF 13 instead of medium CRF 16.
 Facts used: BTC week Dec 21–27: high ~$50.7K, low ~$44.4K, weekly close ~$49.2K, +6.1% on the week (two exchanges' data plus press reports). FOMC minutes Wed Dec 30 14:00 ET; jobless claims Thu Dec 31 8:30 ET; US stock markets closed Fri Jan 1; monthly/quarterly/yearly candles close 00:00 UTC Jan 1. Each checked against two independent sources (not published).
