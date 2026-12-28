@@ -57,3 +57,9 @@ In crypto or any market, losses and gains aren't symmetric: down 10% needs +11%,
 X: #CryptoTrading #RiskManagement (alternate: #CryptoTrading #PositionSizing)
 Instagram: #crypto #bitcoin #cryptotrading #riskmanagement #positionsizing #tradingeducation
 TikTok: #crypto #cryptotrading #riskmanagement #tradingtips
+
+## Buffer (scheduled 2026-12-28 17:00 +01:00, automatic)
+- X: 6b3284dc308dc3a0c628b39f
+- Instagram: 6b3284dc9efd29bb471d4bdb
+- TikTok: 6b3284dd61da62bb5d13b259
+Media commit: 3226e6b78acf8831e599f63210df213e5fac6c9e
