@@ -41,7 +41,8 @@ Background: horizontal lines every 80px (white 2.8%), mint glow top-right (16%),
 - Footer: full logo + "mintscript.io" (muted mono) left, CTA right, 1.5px line divider above.
 - Sticker (classic layout only): amber fill, dark mono caps, rotated -2°, "No good setup = no message".
 - Layouts: classic / day sheet / big number / chart (line or bar from sourced data) / split comparison (two halves, before vs after or coin vs coin) / explainer steps (numbered 1-2-3) / colour block (full-bleed lead-accent panel with dark text) / quote card (one big sourced stat or headline in a large card). Don't reuse a layout from the last 2 post sets, and give X, Instagram and TikTok different layouts within one set.
-- TikTok motion: rotate count-up, staggered reveal, chart draw-in, word-by-word headline; don't use the same fade-up every time.
+- TikTok motion: rotate count-up, staggered reveal, chart draw-in, word-by-word reveal of a secondary line; don't use the same fade-up every time.
+- TikTok hook (added 28 Dec 2026): frame 1 already shows the full hook headline (8 words or fewer, a bold claim, surprising number or question), readable without sound. Never fade in or build the hook headline; start other motion within 0.3s.
 
 ## Sizes
 | Platform | px | Format |
