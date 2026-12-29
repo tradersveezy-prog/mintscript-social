@@ -1,4 +1,4 @@
-# 2026-12-29 morning — explainer (e): funding rates, "0.01% sounds tiny, it's 11% a year" (thread / long read, purple lead accent) — 10:00 Berlin slot (posted shareNow; 10:00 had passed)
+# 2026-12-29 morning — explainer (e): funding rates, "0.01% sounds tiny, it's 11% a year" (thread / long read, purple lead accent) — scheduled 10:00 Berlin
 
 Layouts: X = split comparison (positive vs negative funding: who pays, how it's misread, what it shows), IG = colour block (full-bleed purple panel, 0.01% every 8h = about 11% a year), TikTok = big number (reused; only split comparison and colour block were unused in the last 2 sets) with the card sliding in at t=0.05, count-up 0→11%, staggered leverage rows and a word-by-word payoff line.
 Music: focus_lofi.m4a (calm/focused, explainer), mixed at -16 LUFS with fades.
@@ -76,3 +76,9 @@ Crypto perp funding is usually charged every 8 hours, on your full position, not
 X: #CryptoTrading #FundingRates (alternate: #CryptoTrading)
 Instagram: #crypto #bitcoin #cryptotrading #fundingrates #perpetualfutures #derivatives #tradingeducation
 TikTok: #crypto #cryptotrading #fundingrates #tradingtips
+
+## Buffer (scheduled 2026-12-29 10:00 +01:00, automatic)
+- X: 6b3373817ea0379e222b886e
+- Instagram: 6b3373817ea0379e222b8870
+- TikTok: 6b337381540cfa94439395ab
+Media commit: 83bf498e910e6c7a45cba29a00a6e4c7b8abc31f
