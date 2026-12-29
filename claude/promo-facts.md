@@ -6,7 +6,15 @@ Add a date to each line so stale facts are easy to spot. Member quotes need the 
 
 ## Plans and links
 - Free Discord: yes
-- Paid plans start at $29/month. Link: mintscript.io
+- 2026-12-29 (from mintscript.io): Starter, $29/month: about 2 setup alerts a day.
+- 2026-12-29 (from mintscript.io): Pro, $99/month: the full desk: crypto plus XAU, XAG, QQQ and SPY.
+- Link: mintscript.io. Cancel anytime.
+
+## Product (what members get; from mintscript.io, 2026-12-29)
+- MintScript watches the charts and sends a trade idea only when a setup lines up. No good setup = no message.
+- Every alert is a full plan: entry zone, stop ("where you're wrong"), two take-profit levels (TP1, TP2), a letter grade, a short reason for the setup and what would cancel the idea.
+- Alerts land on Telegram, Discord and the website at the same time.
+- MintScript is not a bot that trades your money: you get the idea, you decide.
 
 ## Numbers about MintScript (members, alerts sent, months running, features shipped)
 <!-- e.g. - 2026-12-24: 1,240 members in the Discord -->
