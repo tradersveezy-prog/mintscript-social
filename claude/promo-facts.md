@@ -14,5 +14,6 @@ Add a date to each line so stale facts are easy to spot. Member quotes need the 
 ## Member quotes (verbatim, with permission)
 <!-- e.g. - 2026-12-24: "..." — first name or handle, permission given -->
 
-## Trade results
-Not allowed until claude/change-log.md explicitly clears live numbers. Don't add any here before then.
+## Trade results (cleared for posting 2026-12-29, see claude/change-log.md)
+Only results from after the bug fix. Each line: date added, the exact wording a post may use, and the date range it covers. Include losses (win rate and trade count together, not wins alone).
+<!-- e.g. - 2026-12-29: "62% of trades closed in profit, 48 trades, Dec 1–28" (range Dec 1–28) -->
