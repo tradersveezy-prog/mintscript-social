@@ -12,4 +12,6 @@ What this allows, from today:
 - Posts with a result also carry "Past results don't guarantee future results." (X: may shorten to "Past results aren't a promise."), plus "Crypto trading carries risk." on Instagram and TikTok.
 - Still never: income or "easy money" claims, "guaranteed", fake urgency, per-dollar profit figures, results from before the fix, or anything that reveals the method (entries, setups, timeframes, indicators, settings).
 
+- APPROVAL: any post with a trade result, testimonial, member quote or other performance claim is saved to Buffer as a draft and waits for Sumant's OK. It is never scheduled or published automatically.
+
 Trades before the fix don't reflect the strategy and are never posted.
