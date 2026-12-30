@@ -52,3 +52,9 @@ Realized price is the average cost of every coin, based on the price it last mov
 X: #Bitcoin #Crypto (alternate: #Crypto #OnChain)
 Instagram: #crypto #bitcoin #cryptotrading #btc #onchain #realizedprice #cryptoeducation
 TikTok: #crypto #bitcoin #onchain #cryptotrading
+
+## Buffer (scheduled 2026-12-30 10:00 +01:00, automatic)
+- X: 6b34c58e816c717eb78d86ec
+- Instagram: 6b34c58e929979eff7b06845
+- TikTok: 6b34c58fee76f8b08e62cd2e
+Media commit: 108ee25a8409d56203d2fdf692db27b97aeee848
