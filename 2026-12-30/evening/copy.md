@@ -53,3 +53,6 @@ When traders log off, order books thin out, the same order moves price further a
 X: #Crypto #CryptoTrading
 Instagram: #crypto #bitcoin #cryptotrading #liquidity #orderbook #tradingeducation #riskmanagement
 TikTok: #crypto #cryptotrading #bitcoin #liquidity
+
+## Buffer (scheduled 17:00 Berlin, media from commit ccc5537)
+X 6b352717bb0f54f22d5ddcbe · Instagram 6b352718066df54c8291c0f2 · TikTok 6b352718066df54c8291c109
