@@ -56,3 +56,5 @@ Title: How a crypto liquidation cascade works
 At 10x, under 10% wipes you out.
 That's where crypto liquidation cascades start: forced sells push price into the next batch of liquidations, and each wave feeds the next. Use less leverage and set a stop well before your liquidation price. More crypto education in our free Discord, link in bio.
 #crypto #cryptotrading #leverage #bitcoin
+
+Buffer IDs: X 6b3615d2897ea29066f6858d, IG 6b3615d32d966fc1e314cd8d, TikTok 6b3615d3066df54c82f7260e (all scheduled 10:00 Berlin, no error).
