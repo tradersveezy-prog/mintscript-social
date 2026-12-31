@@ -53,3 +53,6 @@ A stop, targets, a reason and what cancels the idea. If one is missing, you're g
 X: #Crypto #CryptoTrading
 Instagram: #crypto #bitcoin #cryptotrading #tradingplan #riskmanagement #cryptosignals #tradingeducation
 TikTok: #crypto #cryptotrading #tradingplan #riskmanagement
+
+## Buffer (scheduled 17:00 Berlin, media from commit 33a4003)
+X 6b3677c15871fb99d5eeb3da · Instagram 6b3677c22d966fc1e3427587 · TikTok 6b3677c26fcef7f14c9c08f7
