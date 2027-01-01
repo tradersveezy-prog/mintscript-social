@@ -2,6 +2,9 @@
 
 The scheduled morning and evening post tasks read this file. Newest entry first.
 
+## 2027-01-01: trade cards folder (no change to scheduled sets)
+`trade-cards/` now holds the real setup card and result card for each closed MintScript trade, added automatically by an hourly sync job. Read `trade-cards/README.md` before using them. They're for when Sumant asks for a specific trade's cards. The scheduled morning and evening sets don't change and don't use them on their own. When Sumant asks for a trade's cards, the numbers on those cards and in their `trade.json` count as cleared for that post alongside `claude/promo-facts.md` (Sumant, 1 Jan: share the actual setup card with the results when he asks). Everything else in the 29 Dec rules below still applies: Buffer drafts for Sumant's OK, numbers quoted exactly, risk lines, no per-dollar profit figures.
+
 ## 2026-12-29: live trade results cleared (Sumant)
 The bug that was cutting winning trades short is fixed, and Sumant has cleared live numbers for posting.
 
