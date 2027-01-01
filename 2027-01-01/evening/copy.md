@@ -48,3 +48,36 @@ A desk member took our ZEC alert at 1×: entry $946.54, stop $863.71 set before 
 
 ## Buffer DRAFTS (waiting for Sumant, media from commit 5fc7452)
 X 6b37adc8bb0f54f22d71e717 · Instagram 6b37adc84ded4d9c91f5616a · TikTok 6b37adc957624d7ef7c25653 (TikTok marked brand organic / promotional)
+
+## Update (chat, 1 Jan afternoon): collage of the shared cards added
+X = 2 images (quote card + x_collage_2400x1350.png); Instagram = carousel (steps graphic + instagram_collage_1080x1080.png); TikTok unchanged.
+Collage = the Dec 30 alert card + member 1 Journal card (perp, 1×) + member 2 card (spot). Labelled PRIVATE bars cover: member name and photo, USDT profit, both grades, "on Auto" and the apply button, 4H / 48h / 1% risk lines, "AI-powered". The unredacted originals are not kept in this repo. Member 2's result added to promo-facts.md.
+
+### X (updated)
+One $ZEC alert, two members:
+
+Perp at 1×: $946.54 → $1,027, +8.45% (+0.95R)
+Spot: $944.97 → $1,026.48, +8.57%
+
+Alert stop $863.71, set before entry. Dec 30 to Jan 1. Two trades, not a track record. Past results aren't a promise.
+
+#Crypto #CryptoTrading
+
+### Instagram (updated)
+One ZEC alert, two members, start to finish.
+
+Our Dec 30 ZEC alert, closed Jan 1:
+
+1. Entry: $946.54.
+2. Stop: $863.71, set before the entry, where the idea is wrong.
+3. Closed: $1,027. A member on a perpetual at 1× made +8.45%, or +0.95R.
+
+A second member took the same alert on spot: in at $944.97, out at $1,026.48, +8.57%. Same plan, slightly different fills. Swipe for both cards and the original alert.
+
++0.95R means the trade made slightly less than it risked. Not every winner is a big one, and two trades aren't a track record. What counts is that the plan, stop included, was there before the entry.
+
+See how alerts work in our free Discord, link in bio. Plans at mintscript.io.
+
+Past results don't guarantee future results. Crypto trading carries risk.
+
+#crypto #zcash #zec #cryptotrading #tradingplan #riskmanagement #tradingalerts
