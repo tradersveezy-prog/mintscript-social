@@ -115,3 +115,6 @@ Past results don't guarantee future results. Crypto trading carries risk.
 One ZEC trade: +8.45%. Here's the plan.
 Members are bringing in the new year right. One took our ZEC alert at 1×: in at $946.54, stop at $863.71 set before the entry, out at $1,027 for +0.95R. Dec 30 to Jan 1. One crypto trade, not a track record. Want the next one? Free Discord, link in bio. Past results don't guarantee future results. Crypto trading carries risk.
 #crypto #zec #cryptotrading #tradingplan
+
+## Update 3 (chat): minimal collage labels
+Labels now "Alert · Dec 30", "Perp · 1×", "Spot"; eyebrow "— Crypto"; small print "Closed Jan 1. Not a track record. Past results don't guarantee future results." (+ "Crypto trading carries risk." on IG).

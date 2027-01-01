@@ -15,9 +15,9 @@ const LOGO = `data:image/png;base64,${fs.readFileSync(path.join(__dirname, '../a
 const PU = '#A98EFA';
 // [file, w, h, label, boxes in source pixels [x1,y1,x2,y2]]
 const cards = {
-  alert: ['alert.png', 2160, 2160, 'The alert · Dec 30', [[570,265,790,355],[95,390,1230,460],[1825,245,2070,485],[150,760,660,822],[140,1212,1050,1280],[95,2028,780,2085]]],
-  m1: ['member1-journal.png', 2160, 2700, 'Member 1 · perp, 1×', [[1410,120,2040,350],[120,1065,870,1185],[465,605,745,710],[120,2385,820,2475],[1560,2355,2040,2500]]],
-  m2: ['member2-spot.jpg', 1320, 1565, 'Member 2 · spot', []],
+  alert: ['alert.png', 2160, 2160, 'Alert · Dec 30', [[570,265,790,355],[95,390,1230,460],[1825,245,2070,485],[150,760,660,822],[140,1212,1050,1280],[95,2028,780,2085]]],
+  m1: ['member1-journal.png', 2160, 2700, 'Perp · 1×', [[1410,120,2040,350],[120,1065,870,1185],[465,605,745,710],[120,2385,820,2475],[1560,2355,2040,2500]]],
+  m2: ['member2-spot.jpg', 1320, 1565, 'Spot', []],
 };
 const card = (k, w) => { const [f, sw, sh, lab, boxes] = cards[k]; const h = w * sh / sw;
   return `<div class="c" style="width:${w}px"><div class="lab">${lab}</div><div class="im" style="width:${w}px;height:${h}px"><img src="${img(f)}">${boxes.map(([x1,y1,x2,y2]) => `<div class="rd" style="left:${x1/sw*100}%;top:${y1/sh*100}%;width:${(x2-x1)/sw*100}%;height:${(y2-y1)/sh*100}%"><span style="font-size:${Math.max(5, w/50)}px">PRIVATE</span></div>`).join('')}</div></div>`; };
@@ -37,16 +37,16 @@ const base = (w, h, s, body) => `<!doctype html><html><head><meta charset="utf-8
 .fl{display:flex;align-items:center;gap:${22*s}px}.url{font-family:'JetBrains Mono';font-weight:500;color:#8E93A4;letter-spacing:.1em}
 .cta{font-family:'Inter';font-weight:600;background:#2FD98A;color:#0B0C12;border-radius:14px;white-space:nowrap}
 </style></head><body><div class="lines"></div><div class="gm"></div>${body}</body></html>`;
-const CAP = 'Two member trades on our Dec 30 ZEC alert, closed Jan 1. Fills differ by venue. Not a track record. Past results don\'t guarantee future results.';
+const CAP = 'Closed Jan 1. Not a track record. Past results don\'t guarantee future results.';
 // X 1200x675 (rendered at 2x = 2400x1350)
 const X = base(1200, 675, 1, `<div style="position:absolute;left:64px;top:40px;right:64px">
-<div class="eyebrow">— Crypto · Member trades</div><div class="h">Starting 2027 <span class="m">in the green</span></div>
+<div class="eyebrow">— Crypto</div><div class="h">Starting 2027 <span class="m">in the green</span></div>
 <div class="row" style="margin-top:18px">${card('alert', 398)}${card('m1', 318)}${card('m2', 335)}</div>
 <p class="cap" style="margin-top:10px;font-size:12px">${CAP}</p></div>
 <div class="foot" style="height:74px;padding:0 64px"><div class="fl"><img src="${LOGO}" style="height:30px"><span class="url" style="font-size:14px">MINTSCRIPT.IO</span></div><span class="cta" style="font-size:16px;padding:11px 20px">Join the free Discord</span></div>`);
 // IG 1080x1080
 const IG = base(1080, 1080, 1.5, `<div style="position:absolute;left:64px;top:52px;right:64px">
-<div class="eyebrow">— Crypto · Member trades</div><div class="h" style="font-size:52px;white-space:nowrap">Starting 2027 <span class="m">in the green</span></div>
+<div class="eyebrow">— Crypto</div><div class="h" style="font-size:52px;white-space:nowrap">Starting 2027 <span class="m">in the green</span></div>
 <div class="row" style="margin-top:24px">${card('alert', 660)}<div>${card('m1', 257)}<div style="height:14px"></div>${card('m2', 257)}</div></div>
 </div><p class="cap" style="position:absolute;left:64px;right:64px;bottom:122px;font-size:16px">${CAP} Crypto trading carries risk.</p>
 <div class="foot" style="height:104px;padding:0 64px"><div class="fl"><img src="${LOGO}" style="height:40px"><span class="url" style="font-size:18px">MINTSCRIPT.IO</span></div><span class="cta" style="font-size:22px;padding:15px 26px">Join the free Discord</span></div>`);
