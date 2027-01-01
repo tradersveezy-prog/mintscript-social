@@ -45,3 +45,6 @@ Caption:
 One ZEC trade: +8.45%. Here's the plan.
 A desk member took our ZEC alert at 1×: entry $946.54, stop $863.71 set before the entry, closed at $1,027 for +0.95R. Opened Dec 30, closed Jan 1. One crypto trade, not a track record. See how alerts work in our free Discord, link in bio. Past results don't guarantee future results. Crypto trading carries risk.
 #crypto #zec #cryptotrading #tradingplan
+
+## Buffer DRAFTS (waiting for Sumant, media from commit 5fc7452)
+X 6b37adc8bb0f54f22d71e717 · Instagram 6b37adc84ded4d9c91f5616a · TikTok 6b37adc957624d7ef7c25653 (TikTok marked brand organic / promotional)
