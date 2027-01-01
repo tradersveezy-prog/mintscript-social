@@ -1,4 +1,4 @@
-# 2027-01-01 morning — recap (b): 2026 yearly close, Bitcoin's first back-to-back red years; lesson "three examples make a story, not a rule" (short and useful, red lead accent) — shareNow (run finished after 10:00 Berlin)
+# 2027-01-01 morning — recap (b): 2026 yearly close, Bitcoin's first back-to-back red years; lesson "three examples make a story, not a rule" (short and useful, red lead accent) — published shareNow at 09:58 Berlin (meant for 10:00; the clock was misread as past 10:00)
 
 Layouts: X = big number ("2 red years in a row" + past red-year card), IG = split comparison (the pattern vs what happened), TikTok = chart (yearly result strip 2013–2026; reused, only big number and split comparison were unused in the last 2 sets). Motion: hook static from frame 1; year tiles pop in from t=0.1 staggered; 2025+2026 highlight at 2.4s; secondary line at 3.2s; word-by-word payoff from 4.2s; CTA at 5.6s.
 Lead accent: red (down-move topic; last 2 sets: amber, blue). CTA mint.
@@ -48,3 +48,6 @@ Bitcoin fell in 2025 and again in 2026, its first two losing years in a row. Bef
 X: #Bitcoin #Crypto (alternate: #Crypto #Bitcoin)
 Instagram: #crypto #bitcoin #cryptotrading #btc #cryptoeducation #tradingpsychology #yearlyclose
 TikTok: #crypto #bitcoin #cryptotrading #cryptoeducation
+
+## Buffer (shareNow, sent 2027-01-01 08:58 UTC = 09:58 Berlin, media from commit 3824b85)
+X 6b376ac15871fb99d55121e7 · Instagram 6b376ac35871fb99d5512239 · TikTok 6b376acc5871fb99d551226e
