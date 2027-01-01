@@ -102,3 +102,6 @@ No old palette, no more than two accent colours on one graphic, no gradient text
 
 ## Voice benchmark (added 1 Jan 2027)
 Talk like a trader, not a textbook: short, terse, slangy. Tone examples (the tone to hit, not lines to reuse; write fresh ones each time): "ZEC longs ate." / "Longed it. Booked it." / "Closed green. Next." / "Alert hit. Trade closed." Too corny: explainer lines like "POV: you set the stop before the entry", "Two members, one alert", "Starting 2027 in the green". Results banners carry no dates on the graphic (the caption keeps the date range the change-log requires); the fine print stays: "Not a track record. Past results don't guarantee future results."
+
+## PnL / results post template (approved 1 Jan 2027)
+Only four things: one headline, the setup card (`call.png`) overlapping the result card (`outcome.png`), the CTA "Join the Discord to find out more", and one faint fine-print line. No pills, sublines, badges or labels. Headline format: short lines in trader voice, last segment a big gradient punchline (reference: "The trade idea came in. We took it. Profit." — tone, not a line to reuse). Render with `node render/pnl-template.js trade-cards/<folder> "Line|Line|Punch." OUTDIR` (X 2400×1350 + Instagram 1080). Results posts are always Buffer drafts for Sumant's OK.
