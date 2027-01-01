@@ -37,16 +37,16 @@ const base = (w, h, s, body) => `<!doctype html><html><head><meta charset="utf-8
 .fl{display:flex;align-items:center;gap:${22*s}px}.url{font-family:'JetBrains Mono';font-weight:500;color:#8E93A4;letter-spacing:.1em}
 .cta{font-family:'Inter';font-weight:600;background:#2FD98A;color:#0B0C12;border-radius:14px;white-space:nowrap}
 </style></head><body><div class="lines"></div><div class="gm"></div>${body}</body></html>`;
-const CAP = 'Two members, one alert, opened Dec 30, closed Jan 1. Fills differ by venue. Not a track record. Past results don\'t guarantee future results.';
+const CAP = 'Two member trades on our Dec 30 ZEC alert, closed Jan 1. Fills differ by venue. Not a track record. Past results don\'t guarantee future results.';
 // X 1200x675 (rendered at 2x = 2400x1350)
 const X = base(1200, 675, 1, `<div style="position:absolute;left:64px;top:40px;right:64px">
-<div class="eyebrow">— Crypto · Receipts</div><div class="h">Two members, <span class="m">one alert</span></div>
+<div class="eyebrow">— Crypto · Member trades</div><div class="h">Starting 2027 <span class="m">in the green</span></div>
 <div class="row" style="margin-top:18px">${card('alert', 398)}${card('m1', 318)}${card('m2', 335)}</div>
 <p class="cap" style="margin-top:10px;font-size:12px">${CAP}</p></div>
 <div class="foot" style="height:74px;padding:0 64px"><div class="fl"><img src="${LOGO}" style="height:30px"><span class="url" style="font-size:14px">MINTSCRIPT.IO</span></div><span class="cta" style="font-size:16px;padding:11px 20px">Join the free Discord</span></div>`);
 // IG 1080x1080
 const IG = base(1080, 1080, 1.5, `<div style="position:absolute;left:64px;top:52px;right:64px">
-<div class="eyebrow">— Crypto · Receipts</div><div class="h" style="font-size:60px">Two members, <span class="m">one alert</span></div>
+<div class="eyebrow">— Crypto · Member trades</div><div class="h" style="font-size:52px;white-space:nowrap">Starting 2027 <span class="m">in the green</span></div>
 <div class="row" style="margin-top:24px">${card('alert', 660)}<div>${card('m1', 257)}<div style="height:14px"></div>${card('m2', 257)}</div></div>
 </div><p class="cap" style="position:absolute;left:64px;right:64px;bottom:122px;font-size:16px">${CAP} Crypto trading carries risk.</p>
 <div class="foot" style="height:104px;padding:0 64px"><div class="fl"><img src="${LOGO}" style="height:40px"><span class="url" style="font-size:18px">MINTSCRIPT.IO</span></div><span class="cta" style="font-size:22px;padding:15px 26px">Join the free Discord</span></div>`);

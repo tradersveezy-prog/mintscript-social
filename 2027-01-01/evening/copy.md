@@ -81,3 +81,37 @@ See how alerts work in our free Discord, link in bio. Plans at mintscript.io.
 Past results don't guarantee future results. Crypto trading carries risk.
 
 #crypto #zcash #zec #cryptotrading #tradingplan #riskmanagement #tradingalerts
+
+## Update 2 (chat): looser, trader voice; cards first
+Collage headline now "Starting 2027 in the green". Collage is the first image on X and the first slide on Instagram. "Profits all around" softened to "both closed green" (two trades, so no all-members claim).
+
+### X (final draft)
+Our members are bringing in the new year right.
+
+Two of them took our $ZEC alert on Dec 30 and both closed green on Jan 1: +8.45% on a 1× perp, +8.57% on spot.
+
+Two trades, not a track record. Past results aren't a promise.
+
+#Crypto #CryptoTrading
+
+### Instagram (final draft)
+Our members are bringing in the new year right.
+
+Two of them took our Dec 30 ZEC alert, and both closed green on Jan 1:
++8.45% on a perp at 1× (+0.95R)
++8.57% on spot
+
+Same alert, with the stop at $863.71 set before anyone got in. Swipe for the cards.
+
+Honest note: +0.95R means that trade made a bit less than it risked. Not every win is a big one, and two trades aren't a track record. Having the plan before the entry is the part that repeats.
+
+Want the next one? Free Discord, link in bio. Plans at mintscript.io.
+
+Past results don't guarantee future results. Crypto trading carries risk.
+
+#crypto #zcash #zec #cryptotrading #tradingplan #riskmanagement #tradingalerts
+
+### TikTok caption (final draft)
+One ZEC trade: +8.45%. Here's the plan.
+Members are bringing in the new year right. One took our ZEC alert at 1×: in at $946.54, stop at $863.71 set before the entry, out at $1,027 for +0.95R. Dec 30 to Jan 1. One crypto trade, not a track record. Want the next one? Free Discord, link in bio. Past results don't guarantee future results. Crypto trading carries risk.
+#crypto #zec #cryptotrading #tradingplan
