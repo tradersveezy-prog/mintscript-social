@@ -99,3 +99,6 @@ No old palette, no more than two accent colours on one graphic, no gradient text
 - `assets/mintscript-logo-keyed.png` — the same logo with its background removed via colour-to-alpha against #0F1014 and padding cropped. Use this one on graphics.
 - `assets/c2a.py` — the colour-to-alpha script that made it.
 - `render/render.js` — renders X, Instagram and TikTok frames to this guide (`npm i` in `render/`, then `node render.js OUTDIR`; encode frames with ffmpeg at 30fps). Edit the copy blocks for each post.
+
+## Voice benchmark (added 1 Jan 2027)
+Talk like a trader, not a textbook: short, terse, slangy. Approved results-banner headlines: "ZEC longs ate." / "Longed it. Booked it." / "Closed green. Next." / "Alert hit. Trade closed." Too corny: explainer lines like "POV: you set the stop before the entry", "Two members, one alert", "Starting 2027 in the green". Results banners carry no dates on the graphic (the caption keeps the date range the change-log requires); the fine print stays: "Not a track record. Past results don't guarantee future results."
