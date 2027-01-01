@@ -1,0 +1,40 @@
+{
+  "coin": "PUMP",
+  "pair": "PUMPUSDT",
+  "side": "short",
+  "grade": "B",
+  "called_at": "2026-12-29T21:51:16.227522+00:00",
+  "called_at_label": "Dec 29, 2026 · 4:51 PM ET",
+  "closed_at": "2026-12-30T05:09:15.514+00:00",
+  "result": "breakeven",
+  "call_card": {
+    "entry": 0.00339395,
+    "stop": 0.00354767,
+    "targets": [
+      {
+        "price": 0.00327865,
+        "r": "0.8R"
+      },
+      {
+        "price": 0.00316336,
+        "r": "1.5R"
+      }
+    ]
+  },
+  "outcome_card": {
+    "open_price": 0.00339394,
+    "close_price": 0.00340163,
+    "exit": "stop at entry (after moving to breakeven)",
+    "r_multiple": 0,
+    "price_move_pct": -0.23,
+    "headline_pct": 0,
+    "leverage": 20,
+    "usdt": 0,
+    "usdt_calculated": false,
+    "usdt_note": "Booked on the MintScript desk's paper book, 1% risk per trade."
+  },
+  "files": {
+    "call": "call.png",
+    "outcome": "outcome.png"
+  }
+}

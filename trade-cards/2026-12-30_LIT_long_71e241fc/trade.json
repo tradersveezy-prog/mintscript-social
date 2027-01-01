@@ -1,0 +1,40 @@
+{
+  "coin": "LIT",
+  "pair": "LITUSDT",
+  "side": "long",
+  "grade": "B",
+  "called_at": "2026-12-30T13:30:16.538146+00:00",
+  "called_at_label": "Dec 30, 2026 · 8:30 AM ET",
+  "closed_at": "2026-12-30T13:38:29.712+00:00",
+  "result": "win",
+  "call_card": {
+    "entry": 2.20565,
+    "stop": 2.13881394,
+    "targets": [
+      {
+        "price": 2.25577704,
+        "r": "0.8R"
+      },
+      {
+        "price": 2.30590409,
+        "r": "1.5R"
+      }
+    ]
+  },
+  "outcome_card": {
+    "open_price": 2.20565,
+    "close_price": 2.2113,
+    "exit": "closed by hand",
+    "r_multiple": 0.08,
+    "price_move_pct": 0.26,
+    "headline_pct": 5.12,
+    "leverage": 20,
+    "usdt": 88.8,
+    "usdt_calculated": false,
+    "usdt_note": "Booked on the MintScript desk's paper book, 1% risk per trade."
+  },
+  "files": {
+    "call": "call.png",
+    "outcome": "outcome.png"
+  }
+}

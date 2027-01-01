@@ -1,0 +1,40 @@
+{
+  "coin": "ETH",
+  "pair": "ETHUSDT",
+  "side": "long",
+  "grade": "B",
+  "called_at": "2026-12-30T11:06:13.206185+00:00",
+  "called_at_label": "Dec 30, 2026 · 6:06 AM ET",
+  "closed_at": "2026-12-30T12:00:21.47+00:00",
+  "result": "breakeven",
+  "call_card": {
+    "entry": 1578.125,
+    "stop": 1561.64386503,
+    "targets": [
+      {
+        "price": 1590.48585123,
+        "r": "0.8R"
+      },
+      {
+        "price": 1602.84670246,
+        "r": "1.5R"
+      }
+    ]
+  },
+  "outcome_card": {
+    "open_price": 1578.125,
+    "close_price": 1576.8625,
+    "exit": "stop at entry (after moving to breakeven)",
+    "r_multiple": 0,
+    "price_move_pct": -0.08,
+    "headline_pct": 0,
+    "leverage": 20,
+    "usdt": 0,
+    "usdt_calculated": false,
+    "usdt_note": "Booked on the MintScript desk's paper book, 1% risk per trade."
+  },
+  "files": {
+    "call": "call.png",
+    "outcome": "outcome.png"
+  }
+}

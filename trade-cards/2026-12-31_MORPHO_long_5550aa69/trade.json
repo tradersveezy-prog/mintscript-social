@@ -1,0 +1,40 @@
+{
+  "coin": "MORPHO",
+  "pair": "MORPHOUSDT",
+  "side": "long",
+  "grade": "B",
+  "called_at": "2026-12-31T11:12:14.964024+00:00",
+  "called_at_label": "Dec 31, 2026 · 6:12 AM ET",
+  "closed_at": "2026-12-31T15:38:02.509+00:00",
+  "result": "loss",
+  "call_card": {
+    "entry": 1.5624,
+    "stop": 1.52029952,
+    "targets": [
+      {
+        "price": 1.59397536,
+        "r": "0.7R"
+      },
+      {
+        "price": 1.63555072,
+        "r": "1.7R"
+      }
+    ]
+  },
+  "outcome_card": {
+    "open_price": 1.5624,
+    "close_price": 1.52029952,
+    "exit": "stop",
+    "r_multiple": -1,
+    "price_move_pct": -2.69,
+    "headline_pct": -53.89,
+    "leverage": 20,
+    "usdt": -864.81,
+    "usdt_calculated": false,
+    "usdt_note": "Booked on the MintScript desk's paper book, 1% risk per trade."
+  },
+  "files": {
+    "call": "call.png",
+    "outcome": "outcome.png"
+  }
+}

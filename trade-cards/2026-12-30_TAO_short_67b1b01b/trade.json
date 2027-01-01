@@ -1,0 +1,40 @@
+{
+  "coin": "TAO",
+  "pair": "TAOUSDT",
+  "side": "short",
+  "grade": "B",
+  "called_at": "2026-12-30T12:03:13.960816+00:00",
+  "called_at_label": "Dec 30, 2026 · 7:03 AM ET",
+  "closed_at": "2026-12-30T13:24:17.278+00:00",
+  "result": "breakeven",
+  "call_card": {
+    "entry": 154.3245,
+    "stop": 163.46180647,
+    "targets": [
+      {
+        "price": 147.47152015,
+        "r": "0.8R"
+      },
+      {
+        "price": 140.61854029,
+        "r": "1.5R"
+      }
+    ]
+  },
+  "outcome_card": {
+    "open_price": 154.3245,
+    "close_price": 154.78136532,
+    "exit": "stop at entry (after moving to breakeven)",
+    "r_multiple": 0,
+    "price_move_pct": -0.3,
+    "headline_pct": 0,
+    "leverage": 20,
+    "usdt": 0,
+    "usdt_calculated": false,
+    "usdt_note": "Booked on the MintScript desk's paper book, 1% risk per trade."
+  },
+  "files": {
+    "call": "call.png",
+    "outcome": "outcome.png"
+  }
+}

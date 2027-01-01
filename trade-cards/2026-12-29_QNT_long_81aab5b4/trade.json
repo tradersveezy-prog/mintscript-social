@@ -1,0 +1,40 @@
+{
+  "coin": "QNT",
+  "pair": "QNTUSDT",
+  "side": "long",
+  "grade": "B",
+  "called_at": "2026-12-29T01:18:15.160596+00:00",
+  "called_at_label": "Dec 28, 2026 · 8:18 PM ET",
+  "closed_at": "2026-12-29T17:48:15.555+00:00",
+  "result": "loss",
+  "call_card": {
+    "entry": 117.39405,
+    "stop": 114.22665267,
+    "targets": [
+      {
+        "price": 119.769598,
+        "r": "0.8R"
+      },
+      {
+        "price": 122.14514599,
+        "r": "1.5R"
+      }
+    ]
+  },
+  "outcome_card": {
+    "open_price": 117.39405,
+    "close_price": 114.22665267,
+    "exit": "stop",
+    "r_multiple": -1,
+    "price_move_pct": -2.7,
+    "headline_pct": -53.96,
+    "leverage": 20,
+    "usdt": -1130.49,
+    "usdt_calculated": false,
+    "usdt_note": "Booked on the MintScript desk's paper book, 1% risk per trade."
+  },
+  "files": {
+    "call": "call.png",
+    "outcome": "outcome.png"
+  }
+}

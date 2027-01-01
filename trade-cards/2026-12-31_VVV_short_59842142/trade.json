@@ -1,0 +1,40 @@
+{
+  "coin": "VVV",
+  "pair": "VVVUSDT",
+  "side": "short",
+  "grade": "B",
+  "called_at": "2026-12-31T14:30:16.684858+00:00",
+  "called_at_label": "Dec 31, 2026 · 9:30 AM ET",
+  "closed_at": "2026-12-31T14:57:21.82+00:00",
+  "result": "win",
+  "call_card": {
+    "entry": 36.07472,
+    "stop": 37.02195518,
+    "targets": [
+      {
+        "price": 35.36429362,
+        "r": "0.8R"
+      },
+      {
+        "price": 34.65386724,
+        "r": "1.5R"
+      }
+    ]
+  },
+  "outcome_card": {
+    "open_price": 36.07472,
+    "close_price": 34.572,
+    "exit": "second target",
+    "r_multiple": 1.28,
+    "price_move_pct": 4.17,
+    "headline_pct": 67.37,
+    "leverage": 20,
+    "usdt": 1435.51,
+    "usdt_calculated": false,
+    "usdt_note": "Booked on the MintScript desk's paper book, 1% risk per trade."
+  },
+  "files": {
+    "call": "call.png",
+    "outcome": "outcome.png"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "coin": "ZEC",
+  "pair": "ZECUSDT",
+  "side": "long",
+  "grade": "B",
+  "called_at": "2026-12-30T12:00:00+00:00",
+  "called_at_label": "Dec 30, 2026 · 7:00 AM ET",
+  "closed_at": "2027-01-01T12:00:00+00:00",
+  "result": "win",
+  "call_card": {
+    "entry": 946.54,
+    "stop": 863.70964286,
+    "targets": [
+      {
+        "price": 1112.20071429,
+        "r": "2R"
+      }
+    ]
+  },
+  "outcome_card": {
+    "open_price": 946.54,
+    "close_price": 1026.56,
+    "exit": "time limit (48h)",
+    "r_multiple": 0.95,
+    "price_move_pct": 8.45,
+    "headline_pct": 8.45,
+    "leverage": 1,
+    "usdt": 1043.28,
+    "usdt_calculated": true,
+    "usdt_note": "Calculated, not booked: R multiple x the desk's usual risk per trade (1% of its paper book) at the time of the call."
+  },
+  "files": {
+    "call": "call.png",
+    "outcome": "outcome.png"
+  }
+}

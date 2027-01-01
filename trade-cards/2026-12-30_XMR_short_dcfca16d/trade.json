@@ -1,0 +1,40 @@
+{
+  "coin": "XMR",
+  "pair": "XMRUSDT",
+  "side": "short",
+  "grade": "B",
+  "called_at": "2026-12-30T16:00:20.567913+00:00",
+  "called_at_label": "Dec 30, 2026 · 11:00 AM ET",
+  "closed_at": "2026-12-30T22:09:17.136+00:00",
+  "result": "win",
+  "call_card": {
+    "entry": 388.92,
+    "stop": 399.7285034,
+    "targets": [
+      {
+        "price": 380.81362245,
+        "r": "0.8R"
+      },
+      {
+        "price": 372.7072449,
+        "r": "1.5R"
+      }
+    ]
+  },
+  "outcome_card": {
+    "open_price": 388.92,
+    "close_price": 389.46042517,
+    "exit": "stop at entry (after moving to breakeven)",
+    "r_multiple": 0.22,
+    "price_move_pct": -0.14,
+    "headline_pct": 12.14,
+    "leverage": 20,
+    "usdt": 235.16,
+    "usdt_calculated": false,
+    "usdt_note": "Booked on the MintScript desk's paper book, 1% risk per trade."
+  },
+  "files": {
+    "call": "call.png",
+    "outcome": "outcome.png"
+  }
+}

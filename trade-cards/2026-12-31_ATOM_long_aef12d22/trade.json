@@ -1,0 +1,40 @@
+{
+  "coin": "ATOM",
+  "pair": "ATOMUSDT",
+  "side": "long",
+  "grade": "B",
+  "called_at": "2026-12-31T15:00:21.573005+00:00",
+  "called_at_label": "Dec 31, 2026 · 10:00 AM ET",
+  "closed_at": "2026-12-31T16:06:19.889+00:00",
+  "result": "loss",
+  "call_card": {
+    "entry": 0.9785,
+    "stop": 0.95643064,
+    "targets": [
+      {
+        "price": 0.99505202,
+        "r": "0.7R"
+      },
+      {
+        "price": 1.02035404,
+        "r": "1.9R"
+      }
+    ]
+  },
+  "outcome_card": {
+    "open_price": 0.9785,
+    "close_price": 0.95643064,
+    "exit": "stop",
+    "r_multiple": -1,
+    "price_move_pct": -2.26,
+    "headline_pct": -45.11,
+    "leverage": 20,
+    "usdt": -820.59,
+    "usdt_calculated": false,
+    "usdt_note": "Booked on the MintScript desk's paper book, 1% risk per trade."
+  },
+  "files": {
+    "call": "call.png",
+    "outcome": "outcome.png"
+  }
+}

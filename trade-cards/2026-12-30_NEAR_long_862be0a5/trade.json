@@ -1,0 +1,40 @@
+{
+  "coin": "NEAR",
+  "pair": "NEARUSDT",
+  "side": "long",
+  "grade": "B",
+  "called_at": "2026-12-30T09:15:26.57593+00:00",
+  "called_at_label": "Dec 30, 2026 · 4:15 AM ET",
+  "closed_at": "2026-12-30T11:03:18.955+00:00",
+  "result": "breakeven",
+  "call_card": {
+    "entry": 2.386875,
+    "stop": 2.29421183,
+    "targets": [
+      {
+        "price": 2.45637237,
+        "r": "0.7R"
+      },
+      {
+        "price": 2.52586975,
+        "r": "1.5R"
+      }
+    ]
+  },
+  "outcome_card": {
+    "open_price": 2.386875,
+    "close_price": 2.38224184,
+    "exit": "stop at entry (after moving to breakeven)",
+    "r_multiple": 0,
+    "price_move_pct": -0.19,
+    "headline_pct": 0,
+    "leverage": 20,
+    "usdt": 0,
+    "usdt_calculated": false,
+    "usdt_note": "Booked on the MintScript desk's paper book, 1% risk per trade."
+  },
+  "files": {
+    "call": "call.png",
+    "outcome": "outcome.png"
+  }
+}

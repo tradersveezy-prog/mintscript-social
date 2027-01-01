@@ -1,0 +1,40 @@
+{
+  "coin": "LINK",
+  "pair": "LINKUSDT",
+  "side": "short",
+  "grade": "B",
+  "called_at": "2026-12-30T17:00:19.003199+00:00",
+  "called_at_label": "Dec 30, 2026 · 12:00 PM ET",
+  "closed_at": "2026-12-30T21:32:03.318+00:00",
+  "result": "win",
+  "call_card": {
+    "entry": 7.421,
+    "stop": 7.58834738,
+    "targets": [
+      {
+        "price": 7.29548946,
+        "r": "0.8R"
+      },
+      {
+        "price": 7.16997892,
+        "r": "1.5R"
+      }
+    ]
+  },
+  "outcome_card": {
+    "open_price": 7.421,
+    "close_price": 7.42936737,
+    "exit": "stop at entry (after moving to breakeven)",
+    "r_multiple": 0.33,
+    "price_move_pct": -0.11,
+    "headline_pct": 14.96,
+    "leverage": 20,
+    "usdt": 329.69,
+    "usdt_calculated": false,
+    "usdt_note": "Booked on the MintScript desk's paper book, 1% risk per trade."
+  },
+  "files": {
+    "call": "call.png",
+    "outcome": "outcome.png"
+  }
+}
