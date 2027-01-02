@@ -44,3 +44,6 @@ Crypto never closes, but most desks take the weekend off. Thin order books let s
 X: #Crypto #CryptoTrading
 Instagram: #crypto #bitcoin #cryptotrading #weekendtrading #liquidity #cryptoeducation #tradingtips
 TikTok: #crypto #cryptotrading #bitcoin #tradingtips
+
+## Buffer (scheduled 17:00 Berlin, media from commit ade9708)
+X 6b391c985871fb99d5122b0d · Instagram 6b391c986f411e80c722fe1d · TikTok 6b391c998cfcedbdef34cebc
